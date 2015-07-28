@@ -1,0 +1,6 @@
+#The Tweet file!
+These files, all beginning with `Tweet` are the main focus in `DataDotPy` right now. 
+These are part of an ongoing effort to build a program that helps to better understand why a trending topic, is in fact, a trending topic, and can we make a prediction based on the data we find? The prediction being, will that topic become a trending one.
+
+##Phase 1 Update:
+So far the program is at a point where it can analyse the .csv file that Twitter Analytics lets you download, and it can gather Tweets via the RESTFul API, but more importantly the program can gather incoming tweets from any topic of your choosing, store some of the data and analyse it so that you can understand just how engaged the users were with that topic. The latter part is what is currently receiving the most attention because it is capable of gathering the data needed to, hopefully, predict your potential for becoming a trending topic. Although, it is not quite there yet, but stay tuned! More to come in the future.
