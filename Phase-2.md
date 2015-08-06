@@ -1,4 +1,4 @@
-Moving out of Phase 1 and into Phase 2 we are diving deeper into analysis. A new database is being used (hint: RethinkDB). This should make it easier to analyze even more data than before, as RethinkDB allows for more storage and easier retrieval of data. 
+Moving out of Phase 1 and into Phase 2 we are diving deeper into analysis. A new database is being used (hint: RethinkDB). This should make it easier to analyze even more data than before, as RethinkDB allows for more storage and easier retrieval of data. SciKit allows more complex and deeper analysis of this data, and may in fact help us reach the end goal.
 
 #Update 1
 
